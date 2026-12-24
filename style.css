@@ -1,0 +1,167 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: hsl(30, 54%, 90%);
+    color: hsl(30, 10%, 34%);
+    line-height: 1.5;
+    font-family:"Outfit", sans-serif ;
+    font-size: 16px;
+    font-weight: 400;
+}
+img {
+    display: block;
+    border-radius: 12px; 
+    width: 100%;
+    height: auto;
+    margin-bottom: 40px;
+    }
+.contenedor {
+    width: 100%;
+    max-width: 736px;
+   
+    text-align: left;
+    margin: 120px auto;
+    padding: 40px;
+    border-radius: 24px;
+    background-color:hsl(0, 0%, 100%);
+    
+    }
+    .preparation {
+        background-color: hsl(330, 100%, 98%);
+        padding: 24px 28px;
+        border-radius: 12px;
+        margin: 32px 0;
+
+    }
+
+    .contenedor h1 {
+        color: hsl(24, 5%, 18%);
+        font-family: "Young Serif", serif;
+        font-size: 40px;
+        font-weight: 400;
+        margin: 0 0 24px;
+        
+    }
+   .introduccion {
+        font-size: 16px;
+        font-family: "Outfit", sans-serif;
+        font-weight: 400;
+        line-height: 1.5;
+        margin: 0 0 24px;
+
+    }
+    .contenedor h2 {
+    font-family: "Young Serif", serif;
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 1.2;
+    margin: 0 0 24px;
+    color: hsl(14, 45%, 36%);
+
+}
+.seminegrita {
+    font-weight: 600;
+    font-family: "Outfit", sans-serif;
+    font-size: 16px;
+}
+.instruc {
+font-weight: 600;
+    font-family: "Outfit", sans-serif;
+    font-size: 16px;
+}
+
+.preparation h3 {
+    font-weight: 700;
+    font-family: "Outfit", sans-serif; 
+    font-size: 20px;
+    margin: 0 0 16px;
+    color: hsl(332, 51%, 32%);
+}
+.lista {
+    margin: 0;
+    padding-left: 24px;
+}
+.lista li {
+    margin-bottom: 8px;
+    padding-left: 16px;
+}
+
+.lista li::marker {
+    color: hsl(332, 51%, 32%);
+}
+.ingredientes {
+    margin-bottom: 32px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid hsl(30, 18%, 87%);
+}
+
+.instrucciones {
+    padding-bottom: 32px;
+    border-bottom: 1px solid hsl(30, 18%, 87%);
+}
+.lista2 {
+    margin: 0;
+    padding-left: 24px;
+}
+.lista2 li {
+     padding-left: 16px; 
+     margin-bottom: 8px;
+     }
+.lista2 li::marker{
+    color: hsl(14, 45%, 36%);
+}
+
+.instrucciones ol {
+    margin: 0;
+    padding-left: 24px;
+}
+.instrucciones li {
+     padding-left: 16px; 
+     margin-bottom: 8px;
+}
+.instrucciones li::marker {
+    color: hsl(14, 45%, 36%);
+}
+.nutricion {
+    margin-bottom: 0;
+    margin-top: 24px;
+}
+.final_info {
+    margin-bottom: 24px;
+}
+.final_info2 {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+.final_info2 li {
+   font-weight: 600;
+    font-family: "Outfit", sans-serif; 
+    list-style: none;
+    border-bottom: 1px solid hsl(30, 18%, 87%);
+    font-size: 0;
+    padding: 12px 24px;
+    
+}
+
+
+.info2 {
+    display: inline-block;
+    width: 50%;
+    font-weight: 400;
+    font-size: 16px;
+    
+}
+.final_info2 .no_border {
+    border-bottom: none;
+}
+.valores {
+    display: inline-block;
+    width: 50%;
+    color: hsl(14, 45%, 36%);
+    font-weight: 600;
+    font-size: 16px;
+}
